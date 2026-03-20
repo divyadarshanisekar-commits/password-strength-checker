@@ -1,0 +1,1 @@
+Password Strength Checker is a simple web app that evaluates password security in real time. It analyzes length, uppercase letters, numbers, and special characters, and displays strength using a color-coded bar with instant feedback for users.
